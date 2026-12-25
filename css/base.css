@@ -1,0 +1,13 @@
+html {
+    background:
+        radial-gradient(ellipse 640px 420px at 50% 180px,
+            rgba(124, 92, 232, 0.13), transparent) no-repeat #08080a;
+    color-scheme: dark;
+    min-height: 100%;
+}
+
+body {
+    color: #f1f0f5;
+    font-family: Manrope, system-ui, sans-serif;
+    line-height: 1.7;
+}
